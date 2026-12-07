@@ -60,7 +60,7 @@ The Spring Boot Starter is published on [Maven Central](https://central.sonatype
 #### Gradle
 
 ```kotlin
-implementation("io.github.dmitrysulman:logback-access-reactor-netty-spring-boot-starter:1.3.2")
+implementation("io.github.dmitrysulman:logback-access-reactor-netty-spring-boot-starter:1.4.0")
 ```
 
 #### Maven
@@ -69,7 +69,7 @@ implementation("io.github.dmitrysulman:logback-access-reactor-netty-spring-boot-
 <dependency>
     <groupId>io.github.dmitrysulman</groupId>
     <artifactId>logback-access-reactor-netty-spring-boot-starter</artifactId>
-    <version>1.3.2</version>
+    <version>1.4.0</version>
 </dependency>
 ```
 
@@ -110,9 +110,9 @@ The `<springProfile>` tag allows you to conditionally include or exclude parts o
 ### Dependencies
 
 - Java 21+
-- Kotlin Standard Library 2.4.10
-- Spring Boot Starter WebFlux 4.1.0+ (should be explicitly provided)
-- Logback-access 2.0.13
+- Kotlin Standard Library 2.4.21
+- Spring Boot Starter WebFlux 4.2.0+ (should be explicitly provided)
+- Logback-access 2.0.16
 
 ## Using as a standalone library
 
@@ -123,7 +123,7 @@ The library is published on [Maven Central](https://central.sonatype.com/artifac
 ##### Gradle
 
 ```kotlin
-implementation("io.github.dmitrysulman:logback-access-reactor-netty:1.3.2")
+implementation("io.github.dmitrysulman:logback-access-reactor-netty:1.4.0")
 ```
 
 #### Maven
@@ -132,7 +132,7 @@ implementation("io.github.dmitrysulman:logback-access-reactor-netty:1.3.2")
 <dependency>
     <groupId>io.github.dmitrysulman</groupId>
     <artifactId>logback-access-reactor-netty</artifactId>
-    <version>1.3.2</version>
+    <version>1.4.0</version>
 </dependency>
 ```
 
@@ -185,10 +185,10 @@ var factory = new ReactorNettyAccessLogFactory(
 ### Dependencies
 
 - Java 21+
-- Kotlin Standard Library 2.4.10
-- Reactor Netty HTTP Server 1.3.5+ (should be explicitly provided)
-- Logback-access 2.0.13
-- SLF4J 2.0.18
+- Kotlin Standard Library 2.4.21
+- Reactor Netty HTTP Server 1.4.0+ (should be explicitly provided)
+- Logback-access 2.0.16
+- SLF4J 2.0.20
 
 ## API documentation
 
